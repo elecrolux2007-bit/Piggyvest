@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f2f7f8;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    margin-top: 23px;
+    align-items: center;
+    height: 80px;
+}
+
+/* Jakarta font faces — place font files in Assets/fonts/ (e.g. Jakarta-Regular.woff2) */
+@font-face {
+    font-family: 'Jakarta';
+    src: url('Assets/fonts/Jakarta-Regular.woff2') format('woff2'),
+    url('Assets/fonts/Jakarta-Regular.woff') format('woff'),
+    url('./Assets/PlusJakartaSans-SemiBold.cf92107f36f071f6384ccce628339e5f.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Jakarta';
+    src: url('Assets/fonts/Jakarta-Medium.woff2') format('woff2'),
+    url('Assets/fonts/Jakarta-Medium.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Jakarta';
+    src: url('Assets/fonts/Jakarta-Bold.woff2') format('woff2'),
+    url('Assets/fonts/Jakarta-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root{
+    --ff-jakarta: 'Jakarta', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --ff-jakarta-heading: 'Jakarta', "Segoe UI", Roboto, sans-serif;
+}
+
+html, body {
+    font-family: var(--ff-jakarta);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-variant-numeric: tabular-nums;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: var(--ff-jakarta-heading);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.nav-bar{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 27.2px;
+    word-spacing: -0.48px;
+    color: #445666;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-one{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    margin-left: 25px;
+
+}
+
+.navbar-two{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    margin-right: 25px;
+}
+
+.new-acc{
+    background-color: #0c1825;
+    color: white;
+    width: 210px;
+    text-align: center;
+    height: 55px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+.Sign-in{
+    background-color: #f2f7f8;
+    color: black;
+    width: 100px;
+    border: 0.5px solid black ;
+    text-align: center;
+    height: 55px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.first-section{
+    display: flex;
+    margin-left: 10px;
+}
+
+.header{
+    margin-top: 120px;
+}
+
+.header h1{
+    font-size: 70px;
+    font-weight: bolder;
+    color: #1f2a41;
+}
+
+.paragraph{
+    width: 430px;
+    font-size: 18px;
+    margin-top: 120px;
+    color:#1f2a41 ;
+}
+
+.iphone{
+    background-color: #1734ca;
+    color: white;
+    width: 170px;
+    font-weight: bold;
+    border: none;
+    height: 70px;
+    border-radius: 15px;
+    font-size: 16px;
+    margin-top: 15px;
+
+}
+.android{
+    background-color: white;
+    color: black;
+    width: 170px;
+    font-weight: bold;
+    border: none;
+    height: 70px;
+    border-radius: 15px;
+    font-size: 16px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
